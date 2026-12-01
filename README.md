@@ -87,5 +87,4 @@ Phase 2（コマ8〜）からは、この TODO アプリに Jest と React Testi
 `.github/workflows/ci.yml` が、PR と `main` への push で `lint` と `test` を並行で実行し、両方通ったら `build` を実行します。
 カバレッジのレポートは artifact（`coverage-report`）に7日間保存されます。
 
-
 アプリ名は環境変数 `NEXT_PUBLIC_APP_NAME` で変えられます（`.env.example` を `.env.local` にコピーして編集）。CI では Variables の `APP_NAME` を使います。
